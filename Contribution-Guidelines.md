@@ -7,7 +7,7 @@ Contributions should be...
 + written using good-quality, safe code that emphasised readability and common-sense (no quick hacks!).
 + written using existing project utilities where possible. There is no need to duplicate code.
 + designed to fit well with the existing codebase structure, and versatile enough to cope with future alterations to the codebase.
-+ written in a style that is consistent with the project's code formatting guidelines.
++ written in a style that is consistent with the project's code formatting guidelines (See [[Code Formatting Guidelines]]).
 
 Some things to note:
 + Complexity is only a good thing when it comes to the final user experience. Code should be written in a simple, obvious and well-documented (comments where necessary) manner such that others can easily understand how it works with little more than a glance.
