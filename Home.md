@@ -10,6 +10,8 @@ N/A
 
 ## Developers
 
+[[Software Structure & Architecture]]
+
 [[Contribution Guidelines|]]
 
 [[Code Formatting Guidelines]]
