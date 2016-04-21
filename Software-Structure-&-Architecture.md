@@ -2,7 +2,7 @@
 
 IronVein is perhaps better described as communications protocol specification coupled with a logical system specification. The client within the IronVein repository is nothing more than an example implementation of the protocol.
 
-If any of you know Linux, you'll know what I mean when I say it works a little bit like Wayland. This repository contains the equivalent of Weston.
+If any of you know Linux, you'll know what I mean when I say it works a little bit like the Wayland protocol in principle. This repository contains the equivalent of Weston.
 
 Here follows a brief description of each specification.
 
