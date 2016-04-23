@@ -6,7 +6,7 @@ This wiki contains useful information about the game, both from the perspective 
 
 ## Players
 
-N/A
+[[Gameplay Ideas]]
 
 ## Developers
 
